@@ -12,3 +12,10 @@ Trabalho com inteligência artificial, inovação, startups e deeptechs, buscand
 - Inovação e empreendedorismo
 - Startups e deeptechs
 - Ciência, tecnologia e negócios
+
+## Links oficiais
+
+- Site: [josemirmoura.com.br](https://josemirmoura.com.br)
+- Bio: [bio.josemirmoura.com.br](https://bio.josemirmoura.com.br)
+
+
