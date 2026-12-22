@@ -19,3 +19,8 @@ Trabalho com inteligência artificial, inovação, startups e deeptechs, buscand
 - Bio: [bio.josemirmoura.com.br](https://bio.josemirmoura.com.br)
 
 
+
+## Palavras-chave
+
+Inteligência artificial · Inovação · Startups · Deeptechs · Ciência e tecnologia · Empreendedorismo · UEPB
+
