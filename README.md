@@ -1,16 +1,14 @@
-## Hi there 👋
+# Josemir Moura
 
-<!--
-**josemirmoura/josemirmoura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor e pesquisador na Universidade Estadual da Paraíba (UEPB), conectando ciência, tecnologia e negócios.
 
-Here are some ideas to get you started:
+## Sobre
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Trabalho com inteligência artificial, inovação, startups e deeptechs, buscando transformar conhecimento científico em soluções com impacto para empresas, instituições e a sociedade.
+
+## Áreas de atuação
+
+- Inteligência artificial aplicada
+- Inovação e empreendedorismo
+- Startups e deeptechs
+- Ciência, tecnologia e negócios
